@@ -1,0 +1,26 @@
+# Virtual Environment
+venv/
+.venv/
+ENV/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit local credentials
+.streamlit/secrets.toml
+
+# IDEs
+.vscode/
+.idea/
+.project
+.metadata
+
+# OS files
+Thumbs.db
+EHthumbs.db
+Desktop.ini
+.DS_Store
